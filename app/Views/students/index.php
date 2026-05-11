@@ -22,9 +22,10 @@
                 </tr>
             </thead>
             <tbody>
+                <?php $no = 1; ?>
                 <?php foreach ($students as $student) : ?>
                     <tr>
-                        <td><?= $student['id'] ?></td>
+                        <td><?= $no++; ?></td>
                         <td><?= $student['nim'] ?></td>
                         <td><?= $student['name'] ?></td>
                         <td><?= $student['pob'] ?></td>
